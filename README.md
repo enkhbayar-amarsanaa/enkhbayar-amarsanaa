@@ -34,7 +34,7 @@ B.S. Data Science & Micro in AI, Inha University (Feb 2027, GPA 4.01/4.5). I bui
 
 ## Certifications & languages
 
-Google Advanced Data Analytics Professional Certificate (2025) · English (IELTS 8.0, TOEFL iBT 101) · Korean (TOPIK 5) · Mongolian (native)
+Google Advanced Data Analytics Professional Certificate (2025) · English (IELTS 8.0, TOEIC Speaking 200, TOEFL iBT 101) · Korean (TOPIK 6) · Mongolian (native)
 
 ## Contact
 
